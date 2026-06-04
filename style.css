@@ -19,3 +19,14 @@
 
     text-align: center;
 }
+
+#hero h1 {
+    font-size: 70px;
+    color: white;
+}
+
+#hero p {
+    font-size: 20px;
+    color: white;
+    margin-top: 10px;
+}
