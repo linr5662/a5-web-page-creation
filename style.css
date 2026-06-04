@@ -62,3 +62,10 @@ nav a {
     color: white;
     text-decoration: none;
 }
+
+#fuji {
+    padding: 100px 20px;
+    text-align: center;
+    background: #111;
+    color: white;
+}
