@@ -30,3 +30,35 @@
     color: white;
     margin-top: 10px;
 }
+
+#hero {
+    height: 100vh;
+    padding-top: 60px;
+}
+
+body {
+    margin: 0;
+}
+
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+
+    background: rgba(207, 48, 96, 0.4);
+    z-index: 1000;
+    padding: 15px 0;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
