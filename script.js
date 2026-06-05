@@ -24,10 +24,10 @@ sakuraSection.addEventListener("click", function(event) {
         petal.classList.add("petal");
 
         petal.style.left =
-            event.offsetX + Math.random() * 100 - 50 + "px";
+        (event.clientX + (Math.random() - 0.5) * window.innerWidth * 0.6) + "px";
 
         petal.style.top =
-            event.offsetY + Math.random() * 30 + "px";
+        (event.clientY + (Math.random() - 0.5) * 100) + "px";
 
         document
             .getElementById("petals-container")
