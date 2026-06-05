@@ -7,7 +7,7 @@ function typeWriter() {
     if (i < text.length) {
         document.getElementById("sushi-text").innerHTML += text.charAt(i);
         i++;
-        setTimeout(typeWriter, 40);
+        setTimeout(typeWriter, 80);
     }
 }
 
