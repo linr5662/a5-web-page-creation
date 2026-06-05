@@ -12,3 +12,29 @@ function typeWriter() {
 }
 
 typeWriter();
+
+const sakuraSection = document.getElementById("sakura");
+
+sakuraSection.addEventListener("click", function(event) {
+
+    for (let i = 0; i < 20; i++) {
+
+        let petal = document.createElement("div");
+
+        petal.classList.add("petal");
+
+        petal.style.left =
+            event.offsetX + Math.random() * 100 - 50 + "px";
+
+        petal.style.top =
+            event.offsetY + Math.random() * 30 + "px";
+
+        document
+            .getElementById("petals-container")
+            .appendChild(petal);
+
+        setTimeout(() => {
+            petal.remove();
+        }, 4000);
+    }
+});

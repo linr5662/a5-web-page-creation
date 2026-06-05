@@ -159,3 +159,34 @@ nav a {
     margin: 30px auto;
     line-height: 1.8;
 }
+
+/* Falling petals */
+
+#sakura {
+    position: relative;
+    overflow: hidden;
+}
+
+.petal {
+    position: absolute;
+    width: 15px;
+    height: 15px;
+
+    background: pink;
+
+    border-radius: 50% 0 50% 50%;
+
+    animation: fall 4s linear forwards;
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(500px) rotate(360deg);
+        opacity: 0;
+    }
+}
