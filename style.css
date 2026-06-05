@@ -79,4 +79,6 @@ nav a {
     max-width: 600px;
     border-radius: 10px;
     margin-bottom: 20px;
+
+     box-shadow: 0 0 20px white;
 }
