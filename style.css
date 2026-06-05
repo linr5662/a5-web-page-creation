@@ -138,3 +138,24 @@ nav a {
     font-size: 40px;
     margin-bottom: 20px;
 }
+
+#sakura img {
+    width: 70%;
+    max-width: 700px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 0 20px rgba(255, 182, 193, 0.8);
+
+    transition: 0.4s;
+}
+
+#sakura img:hover {
+    transform: scale(1.03);
+}
+
+#sakura p {
+    max-width: 800px;
+    margin: 30px auto;
+    line-height: 1.8;
+}
