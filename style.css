@@ -124,3 +124,17 @@ nav a {
 #food img:hover {
     transform: scale(1.05);
 }
+
+/* Sakura Section */
+
+#sakura {
+    padding: 100px 20px;
+    text-align: center;
+    background: #ffe4ec;
+    color: #333;
+}
+
+#sakura h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
