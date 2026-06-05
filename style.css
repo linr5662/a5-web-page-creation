@@ -109,13 +109,14 @@ nav a {
     margin-bottom: 20px;
 }
 
+/* Add glow and touch effects.*/
 #food img {
     height: 500px;
     width: auto;
 
     border-radius: 10px;
 
-    box-shadow: 0 0 15px rgba(255,255,255,0.4);
+    box-shadow: 0 0 15px rgba(225, 207, 210, 0.4);
 
     transition: 0.3s;
 }
