@@ -80,5 +80,18 @@ nav a {
     border-radius: 10px;
     margin-bottom: 20px;
 
-     box-shadow: 0 0 20px white;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        box-shadow: 0 0 10px white;
+    }
+
+    to {
+        box-shadow:
+            0 0 20px white,
+            0 0 40px lightblue,
+            0 0 60px skyblue;
+    }
 }
